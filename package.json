@@ -1,0 +1,54 @@
+{
+  "name": "@svedum/mcp-mail-imap",
+  "version": "0.1.0",
+  "description": "MCP server for IMAP/SMTP mail — Yandex, Mail.ru (OAuth) or any host (login/password)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Svedum",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/svedum/mcp-mail-imap.git"
+  },
+  "homepage": "https://github.com/svedum/mcp-mail-imap#readme",
+  "bugs": {
+    "url": "https://github.com/svedum/mcp-mail-imap/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "imap",
+    "smtp",
+    "email",
+    "yandex",
+    "mailru"
+  ],
+  "bin": {
+    "mcp-mail-imap": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "test": "bun test src",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "postal-mime": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
