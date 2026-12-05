@@ -1,6 +1,6 @@
 {
   "name": "@svedum/mcp-mail-imap",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "MCP server for IMAP/SMTP mail — Yandex, Mail.ru (OAuth) or any host (login/password)",
   "type": "module",
   "license": "MIT",
